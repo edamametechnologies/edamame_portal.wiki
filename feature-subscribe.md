@@ -29,6 +29,19 @@ Plans
 **Description:**
 Current subscription display, monthly/yearly toggle, plan cards with price, token limits, features. Select plan to open Stripe checkout. Loading and error states.
 
+
+---
+
+<div align="center">
+
+![Subscription Plans](https://github.com/edamametechnologies/edamame_portal/wiki/images/02_subscribe_main.png)
+
+*Screenshot of Subscription Plans*
+
+</div>
+
+---
+
 ## 📋 Contents
 
 

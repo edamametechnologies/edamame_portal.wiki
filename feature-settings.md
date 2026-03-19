@@ -29,6 +29,19 @@ Settings
 **Description:**
 Change password form. Current password, new password, confirm password fields. Password strength checker (lowercase, uppercase, number, special char, length). Validation and error handling.
 
+
+---
+
+<div align="center">
+
+![Account Settings](https://github.com/edamametechnologies/edamame_portal/wiki/images/03_settings_main.png)
+
+*Screenshot of Account Settings*
+
+</div>
+
+---
+
 ## 📋 Contents
 
 

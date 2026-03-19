@@ -29,6 +29,19 @@ Home
 **Description:**
 Device selector, usage metrics (AllToken, Threats, Policies, Network, Traffic, Identity) with progress bars, device list with OS icons, register new device, delete device. Device detail with fingerprint, usage breakdown.
 
+
+---
+
+<div align="center">
+
+![Device Overview & Usage](https://github.com/edamametechnologies/edamame_portal/wiki/images/01_home_main.png)
+
+*Screenshot of Device Overview & Usage*
+
+</div>
+
+---
+
 #### 📝 UI Elements & Data
 
 

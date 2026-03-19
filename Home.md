@@ -71,7 +71,7 @@ EDAMAME Portal - Feature Documentation
 
 - **Repository:** [EDAMAME Portal](https://github.com/edamametechnologies/edamame_portal)
 - **Documentation:** Auto-generated from feature definitions
-- **Last Updated:** 2026-03-19 17:12 UTC
+- **Last Updated:** 2026-03-19 17:18 UTC
 
 ---
 

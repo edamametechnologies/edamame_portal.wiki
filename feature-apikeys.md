@@ -29,6 +29,19 @@ API Keys
 **Description:**
 Create API key button. Modal for key name. List of existing keys with name, created date, copy and delete actions. One-time key display after creation with copy button. Warning when revoking.
 
+
+---
+
+<div align="center">
+
+![API Key Management](https://github.com/edamametechnologies/edamame_portal/wiki/images/04_apikeys_main.png)
+
+*Screenshot of API Key Management*
+
+</div>
+
+---
+
 ## 📋 Contents
 
 
