@@ -1,0 +1,42 @@
+
+API Keys
+========
+
+
+
+
+* [🔐 API Keys](#-api-keys)
+	* [⚙️ Sub-Features](#-sub-features)
+		* [1. 🔧 API Key Management](#1--api-key-management)
+	* [📋 Contents](#-contents)
+
+---
+
+![Feature: apikeys](https://img.shields.io/badge/Feature%3A%20apikeys-blue)
+
+# 🔐 API Keys
+
+
+> **Overview**
+> Create and manage API keys for headless environments, CLI tools, and automation. Create keys with custom names, copy keys on creation (shown once), and revoke keys when no longer needed.
+
+## ⚙️ Sub-Features
+
+
+### 1. 🔧 API Key Management
+
+
+**Description:**
+Create API key button. Modal for key name. List of existing keys with name, created date, copy and delete actions. One-time key display after creation with copy button. Warning when revoking.
+
+## 📋 Contents
+
+
+---
+## 🏠 Navigation
+
+- [← Back to Feature Overview](https://github.com/edamametechnologies/edamame_portal/wiki)
+- [📖 Full Documentation](https://github.com/edamametechnologies/edamame_portal/wiki)
+
+---
+*This page was automatically generated from feature definitions.*
