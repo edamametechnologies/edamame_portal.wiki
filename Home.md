@@ -10,7 +10,7 @@ EDAMAME Portal - Feature Documentation
 ## Feature Documentation
 
 ![EDAMAME](https://img.shields.io/badge/EDAMAME-Portal-blue?style=for-the-badge)
-![Features](https://img.shields.io/badge/Features-4-green?style=for-the-badge)
+![Features](https://img.shields.io/badge/Features-5-green?style=for-the-badge)
 
 </div>
 
@@ -27,6 +27,7 @@ EDAMAME Portal - Feature Documentation
 2. [Plans](https://github.com/edamametechnologies/edamame_portal/wiki/feature-subscribe)
 3. [Settings](https://github.com/edamametechnologies/edamame_portal/wiki/feature-settings)
 4. [API Keys](https://github.com/edamametechnologies/edamame_portal/wiki/feature-apikeys)
+5. [Notifications](https://github.com/edamametechnologies/edamame_portal/wiki/feature-notifications)
 
 ---
 
@@ -34,7 +35,7 @@ EDAMAME Portal - Feature Documentation
 
 ### Home
 
-**Description:** The portal home page shows device overview, usage metrics (tokens, threats, policies, network, traffic, identity), device registration, and connected device management.
+**Description:** The portal home page lets a user manage their registered devices and review Cloud LLM token usage. A horizontal device selector (All Devices plus one card per device) drives a usage panel that breaks consumption down by category (tokens, threats, policies, network, traffic, identity) with progress bars. Devices can be registered, edited, or deleted via modals, and usage alerts prompt an upgrade as the token quota fills.
 
 **Action:** [📖 View Details](https://github.com/edamametechnologies/edamame_portal/wiki/feature-home)
 
@@ -42,7 +43,7 @@ EDAMAME Portal - Feature Documentation
 
 ### Plans
 
-**Description:** View and manage your LLM subscription. Compare plans (Free, Pro, Enterprise), switch between monthly and yearly billing, and upgrade or downgrade your subscription.
+**Description:** View and manage your Cloud LLM subscription. Compare token-based plans (Vip, Free, Pro, Max), switch between monthly and yearly billing (yearly saves 20%), and upgrade or downgrade. Choosing a paid plan opens Stripe checkout.
 
 **Action:** [📖 View Details](https://github.com/edamametechnologies/edamame_portal/wiki/feature-subscribe)
 
@@ -50,7 +51,7 @@ EDAMAME Portal - Feature Documentation
 
 ### Settings
 
-**Description:** Account settings including password change. Password validation with strength checker and requirements.
+**Description:** Account settings for managing the EDAMAME account password. Provides a change-password form with validation.
 
 **Action:** [📖 View Details](https://github.com/edamametechnologies/edamame_portal/wiki/feature-settings)
 
@@ -58,9 +59,17 @@ EDAMAME Portal - Feature Documentation
 
 ### API Keys
 
-**Description:** Create and manage API keys for headless environments, CLI tools, and automation. Create keys with custom names, copy keys on creation (shown once), and revoke keys when no longer needed.
+**Description:** Create and manage API keys for headless environments, CLI tools, and automation (used instead of OAuth when running edamame_posture in CI/CD). Create keys with custom names, copy the full key once at creation, and revoke keys when no longer needed.
 
 **Action:** [📖 View Details](https://github.com/edamametechnologies/edamame_portal/wiki/feature-apikeys)
+
+---
+
+### Notifications
+
+**Description:** Browse the security notifications produced by your devices over the last 24 hours. Filter by device, by criticality (Info, Warning, Critical), and by source type (action report, escalation, vulnerability, divergence). Each card expands to reveal the full message plus the underlying remediation actions (with result status and risk score) and security findings (with severity and reference). Results are paginated with a configurable page size.
+
+**Action:** [📖 View Details](https://github.com/edamametechnologies/edamame_portal/wiki/feature-notifications)
 
 ---
 
@@ -71,7 +80,7 @@ EDAMAME Portal - Feature Documentation
 
 - **Repository:** [EDAMAME Portal](https://github.com/edamametechnologies/edamame_portal)
 - **Documentation:** Auto-generated from feature definitions
-- **Last Updated:** 2026-03-19 17:18 UTC
+- **Last Updated:** 2026-07-01 14:40 UTC
 
 ---
 

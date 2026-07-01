@@ -18,7 +18,7 @@ API Keys
 
 
 > **Overview**
-> Create and manage API keys for headless environments, CLI tools, and automation. Create keys with custom names, copy keys on creation (shown once), and revoke keys when no longer needed.
+> Create and manage API keys for headless environments, CLI tools, and automation (used instead of OAuth when running edamame_posture in CI/CD). Create keys with custom names, copy the full key once at creation, and revoke keys when no longer needed.
 
 ## ⚙️ Sub-Features
 
@@ -27,7 +27,7 @@ API Keys
 
 
 **Description:**
-Create API key button. Modal for key name. List of existing keys with name, created date, copy and delete actions. One-time key display after creation with copy button. Warning when revoking.
+Create an API key (named via a modal), view existing keys as cards with name, status, masked prefix, created date, and last-used date, and copy or delete keys. The full key is shown only once at creation, with a warning when revoking.
 
 
 ---

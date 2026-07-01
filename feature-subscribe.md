@@ -18,7 +18,7 @@ Plans
 
 
 > **Overview**
-> View and manage your LLM subscription. Compare plans (Free, Pro, Enterprise), switch between monthly and yearly billing, and upgrade or downgrade your subscription.
+> View and manage your Cloud LLM subscription. Compare token-based plans (Vip, Free, Pro, Max), switch between monthly and yearly billing (yearly saves 20%), and upgrade or downgrade. Choosing a paid plan opens Stripe checkout.
 
 ## ⚙️ Sub-Features
 
@@ -27,7 +27,7 @@ Plans
 
 
 **Description:**
-Current subscription display, monthly/yearly toggle, plan cards with price, token limits, features. Select plan to open Stripe checkout. Loading and error states.
+Displays the current subscription, a monthly/yearly billing toggle, and plan cards (Vip, Free, Pro, Max) with price, token allowance, and support level. Selecting a plan opens Stripe checkout; loading and error states are handled inline.
 
 
 ---

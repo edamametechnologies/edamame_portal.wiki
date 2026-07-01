@@ -18,7 +18,7 @@ Settings
 
 
 > **Overview**
-> Account settings including password change. Password validation with strength checker and requirements.
+> Account settings for managing the EDAMAME account password. Provides a change-password form with validation.
 
 ## ⚙️ Sub-Features
 
@@ -27,7 +27,7 @@ Settings
 
 
 **Description:**
-Change password form. Current password, new password, confirm password fields. Password strength checker (lowercase, uppercase, number, special char, length). Validation and error handling.
+Change-password form with Current password, New password, and Confirm new password fields plus an Update password action. New passwords are validated for strength (length and character classes) with inline error handling.
 
 
 ---
