@@ -8,6 +8,7 @@ API Keys
 * [🔐 API Keys](#-api-keys)
 	* [⚙️ Sub-Features](#-sub-features)
 		* [1. 🔧 API Key Management](#1--api-key-management)
+	* [📚 Workflows](#-workflows)
 	* [📋 Contents](#-contents)
 
 ---
@@ -41,6 +42,11 @@ Create an API key (named via a modal), view existing keys as cards with name, st
 </div>
 
 ---
+
+## 📚 Workflows
+
+
+- [Create an API key](https://github.com/edamametechnologies/edamame_portal/wiki/workflow-create_api_key)
 
 ## 📋 Contents
 

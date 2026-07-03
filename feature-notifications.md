@@ -8,6 +8,7 @@ Notifications
 * [🔐 Notifications](#-notifications)
 	* [⚙️ Sub-Features](#-sub-features)
 		* [1. 🔧 Device Security Notifications](#1--device-security-notifications)
+	* [📚 Workflows](#-workflows)
 	* [📋 Contents](#-contents)
 
 ---
@@ -50,6 +51,11 @@ Lists device security notifications from the last 24 hours with device, critical
 
 - **Notification types**
   - Notifications come from four sources: action reports and escalations (summarizing remediation actions via auto-resolved, confirmation, escalated and failed counts), vulnerabilities (listing findings with severity and reference), and divergences. The list can be filtered by any of these types.
+
+## 📚 Workflows
+
+
+- [Filter device notifications](https://github.com/edamametechnologies/edamame_portal/wiki/workflow-filter_notifications)
 
 ## 📋 Contents
 

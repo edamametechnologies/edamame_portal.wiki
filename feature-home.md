@@ -8,6 +8,7 @@ Home
 * [🔐 Home](#-home)
 	* [⚙️ Sub-Features](#-sub-features)
 		* [1. 🔧 Device Overview & Cloud LLM Usage](#1--device-overview--cloud-llm-usage)
+	* [📚 Workflows](#-workflows)
 	* [📋 Contents](#-contents)
 
 ---
@@ -47,6 +48,11 @@ Select a device (or All Devices) to view its Cloud LLM usage. The primary card s
 
 - **Cloud LLM Usage Metrics**
   - Token consumption is reported overall (AllToken) and per category: Threats, Policies, Network, Traffic, and Identity. Values display as token counts with progress bars relative to the plan limit.
+
+## 📚 Workflows
+
+
+- [Register a device](https://github.com/edamametechnologies/edamame_portal/wiki/workflow-register_device)
 
 ## 📋 Contents
 

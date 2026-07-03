@@ -8,6 +8,7 @@ Plans
 * [🔐 Plans](#-plans)
 	* [⚙️ Sub-Features](#-sub-features)
 		* [1. 🔧 Subscription Plans](#1--subscription-plans)
+	* [📚 Workflows](#-workflows)
 	* [📋 Contents](#-contents)
 
 ---
@@ -41,6 +42,11 @@ Displays the current subscription, a monthly/yearly billing toggle, and plan car
 </div>
 
 ---
+
+## 📚 Workflows
+
+
+- [Choose a subscription plan](https://github.com/edamametechnologies/edamame_portal/wiki/workflow-choose_plan)
 
 ## 📋 Contents
 

@@ -29,6 +29,15 @@ EDAMAME Portal - Feature Documentation
 4. [API Keys](https://github.com/edamametechnologies/edamame_portal/wiki/feature-apikeys)
 5. [Notifications](https://github.com/edamametechnologies/edamame_portal/wiki/feature-notifications)
 
+## 📚 Workflows
+
+> Step-by-step guides for common tasks.
+
+1. [Register a device](https://github.com/edamametechnologies/edamame_portal/wiki/workflow-register_device)
+2. [Create an API key](https://github.com/edamametechnologies/edamame_portal/wiki/workflow-create_api_key)
+3. [Choose a subscription plan](https://github.com/edamametechnologies/edamame_portal/wiki/workflow-choose_plan)
+4. [Filter device notifications](https://github.com/edamametechnologies/edamame_portal/wiki/workflow-filter_notifications)
+
 ---
 
 ## 📋 Feature Details
@@ -80,7 +89,7 @@ EDAMAME Portal - Feature Documentation
 
 - **Repository:** [EDAMAME Portal](https://github.com/edamametechnologies/edamame_portal)
 - **Documentation:** Auto-generated from feature definitions
-- **Last Updated:** 2026-07-01 14:40 UTC
+- **Last Updated:** 2026-07-03 08:21 UTC
 
 ---
 
